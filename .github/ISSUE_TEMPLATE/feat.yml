@@ -1,0 +1,49 @@
+
+name: "FEAT - Yêu cầu chức năng"
+description: "Tạo yêu cầu chức năng mới"
+title: "[FEAT] "
+labels: ["type: FEAT"]
+body:
+  - type: input
+    id: feat_id
+    attributes:
+      label: FEAT ID
+      placeholder: FEAT-001
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả chức năng
+      placeholder: Hệ thống cần cho phép...
+    validations:
+      required: true
+
+  - type: textarea
+    id: actor
+    attributes:
+      label: Người sử dụng
+      placeholder: Sinh viên, giảng viên, quản trị viên...
+    validations:
+      required: true
+
+  - type: textarea
+    id: acceptance
+    attributes:
+      label: Tiêu chí chấp nhận
+      placeholder: "Given... When... Then..."
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: MoSCoW Priority
+      options:
+        - Must have
+        - Should have
+        - Could have
+        - Won't have
+    validations:
+      required: true
