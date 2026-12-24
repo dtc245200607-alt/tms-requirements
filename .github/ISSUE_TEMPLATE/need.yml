@@ -1,0 +1,43 @@
+
+name: "NEED - Nhu cầu nghiệp vụ"
+description: "Tạo yêu cầu nhu cầu nghiệp vụ"
+title: "[NEED] "
+labels: ["type: NEED"]
+body:
+  - type: textarea
+    id: description
+    attributes:
+      label: Mô tả nhu cầu
+      description: Trình bày nhu cầu nghiệp vụ.
+      placeholder: Nhà trường cần...
+    validations:
+      required: true
+
+  - type: textarea
+    id: stakeholder
+    attributes:
+      label: Stakeholder
+      description: Ai là người có nhu cầu?
+    validations:
+      required: true
+
+  - type: textarea
+    id: benefit
+    attributes:
+      label: Lợi ích nghiệp vụ
+      description: Nhu cầu này mang lại lợi ích gì?
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Mức độ ưu tiên
+      options:
+        - Must have
+        - Should have
+        - Could have
+        - Won't have
+    validations:
+      required: true
+
