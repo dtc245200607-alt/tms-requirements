@@ -1,0 +1,51 @@
+
+name: "UC - Trường hợp sử dụng"
+description: "Tạo Use Case mới"
+title: "[UC] "
+labels: ["type: UC"]
+body:
+  - type: input
+    id: uc_id
+    attributes:
+      label: UC ID
+      placeholder: UC-001
+    validations:
+      required: true
+
+  - type: input
+    id: related_feat
+    attributes:
+      label: FEAT liên quan
+      placeholder: FEAT-001
+    validations:
+      required: true
+
+  - type: textarea
+    id: actor
+    attributes:
+      label: Actor
+      placeholder: Sinh viên, giảng viên, quản trị viên...
+    validations:
+      required: true
+
+  - type: textarea
+    id: precondition
+    attributes:
+      label: Tiền điều kiện
+    validations:
+      required: true
+
+  - type: textarea
+    id: main_flow
+    attributes:
+      label: Luồng sự kiện chính
+      placeholder: "1. Actor đăng nhập\n2. Actor chọn chức năng..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: postcondition
+    attributes:
+      label: Hậu điều kiện
+    validations:
+      required: true
